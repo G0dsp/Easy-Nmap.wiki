@@ -4,4 +4,4 @@ The only thing u need its have installed NMAP and have the iq neccesary to ./Eas
 
 And congrats u are a new user of my tool <3 
 
-!https://github.com/G0dsp/Easy-Nmap/blob/main/Captura.PNG!
+!https://github.com/G0dsp/Easy-Nmap/blob/main/EasyNmap.PNG!
