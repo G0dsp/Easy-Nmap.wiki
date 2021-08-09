@@ -1,0 +1,6 @@
+Welcome to the Easy-Nmap wiki!
+
+The only thing u need its have installed NMAP and have the iq neccesary to ./EasyNmap.sh
+
+And congrats u are a new user of my tool <3 
+
